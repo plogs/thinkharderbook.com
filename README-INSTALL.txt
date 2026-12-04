@@ -31,9 +31,12 @@ index.html                 Book landing page
 excerpt.html               Manuscript reading selections
 styles.css                 Responsive styles
 app.js                     Reading-navigation enhancement
-assets/cover.webp          Book cover
+assets/cover.webp          Book cover (990w; also cover-720.webp, cover-400.webp)
 assets/steve-isaacson.webp  Author portrait
-assets/favicon.svg         Site icon
+assets/favicon-32.png      Site icon (from assets/plnkxstone.png)
+assets/icon-192.png        High-res site icon
+assets/apple-touch-icon.png  iOS home-screen icon
+favicon.ico                Fallback icon for /favicon.ico requests
 
 NOTES
 - The exported site contains no ChatGPT login requirement. Visibility
