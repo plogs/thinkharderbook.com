@@ -3,3 +3,14 @@
   vim content/blog/my-post-title.md          # or your editor; fill in title, summary, text
   hugo server -D                              # open http://localhost:1313/ (Ctrl+C to stop)
 
+
+
+  Each new post after that
+ 
+  cd /mnt/usbdrive/plnkx/2019-github/thinkharderbook.com.src
+  hugo new content blog/my-post-title.md
+  vim content/blog/my-post-title.md   # write it; set draft: false when ready
+  hugo server -D                      # preview at http://localhost:1313/
+  git add -A && git commit -m "New post: My Post Title"
+  ./deploy.sh
+
