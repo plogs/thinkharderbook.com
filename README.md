@@ -12,9 +12,34 @@ hugo new content blog/my-post-title.md   # creates a draft
 hugo server -D                            # preview drafts at http://localhost:1313/
 ```
 
-When it's ready, change `draft: true` to `draft: false` in the post, then commit
-and push. The homepage, blog archive, RSS feed and sitemap update automatically.
+The homepage, blog archive, RSS feed and sitemap update automatically.
 Posts dated in the future are not shown until that date.
+
+## Publish
+
+This branch (`hugo-source`) is the source. The live site is the `master`
+branch, checked out next to this folder in `../thinkharderbook.com`, and served
+by GitHub Pages.
+
+1. In the post, change `draft: true` to `draft: false`.
+2. Commit the source:
+
+   ```sh
+   git add -A
+   git commit -m "New post: My Post Title"
+   ```
+
+3. Deploy:
+
+   ```sh
+   ./deploy.sh --dry-run   # optional: build and list what would change
+   ./deploy.sh             # build, bundle, copy into ../thinkharderbook.com, commit
+   ```
+
+   It asks before pushing. Answer `y` to push both branches and make the site live.
+
+Each deploy keeps a bundle of the built site in `dist/` (not committed).
+Never edit files in `../thinkharderbook.com` by hand; the next deploy replaces them.
 
 ## Where things live
 
@@ -28,6 +53,7 @@ Posts dated in the future are not shown until that date.
 | `layouts/blog/` | Blog archive and post templates |
 | `assets/site.css` | All site styles (replaces the theme's stylesheet) |
 | `static/` | Files copied as-is: images, fonts, sample PDF, CNAME, favicon |
+| `deploy.sh` | Builds, bundles and deploys the site to `../thinkharderbook.com` |
 | `themes/hugo-bearcub/` | The theme, as a git submodule. Don't edit it |
 
 Everything custom is outside `themes/`, so the theme can be updated with:
