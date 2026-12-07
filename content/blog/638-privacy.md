@@ -41,3 +41,7 @@ No.
 
 I think discussion about this issue would quickly die on the vine if
 we could get parents and students to not lie about their sex.
+
+Or am I wrong?
+
+I'll try to think harder.
