@@ -1,0 +1,10 @@
+{{- /* Overrides Bear Cub's header. Sticky positioning is pure CSS (assets/site.css). */ -}}
+<a class="skip-link" href="#main-content">Skip to content</a>
+<div class="site-header wrap">
+  <a class="wordmark" href="/" aria-label="Think Harder home"><img class="wordmark-mark" src="/assets/plnkxstone-64.png" srcset="/assets/plnkxstone-64.png 2x, /assets/plnkxstone-96.png 3x" width="24" height="32" alt="">Think Harder</a>
+  <nav aria-label="Main navigation">
+    <a href="/blog/"{{ if eq .Section "blog" }} aria-current="page"{{ end }}>Blog</a>
+    <a href="/#author">About the Author</a>
+    <a class="nav-cta" href="/#get-the-book">Buy the Book</a>
+  </nav>
+</div>

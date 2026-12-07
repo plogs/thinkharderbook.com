@@ -1,0 +1,5 @@
+  cd /mnt/usbdrive/plnkx/2019-github/thinkharderbook.com
+  hugo new content blog/my-post-title.md      # creates a draft
+  vim content/blog/my-post-title.md          # or your editor; fill in title, summary, text
+  hugo server -D                              # open http://localhost:1313/ (Ctrl+C to stop)
+

@@ -1,0 +1,45 @@
+baseURL = "https://thinkharderbook.com/"
+languageCode = "en-us"
+title = "Think Harder: You Might Still Be Wrong"
+theme = "hugo-bearcub"
+copyright = "© 2026 Steve Isaacson"
+enableRobotsTXT = true
+
+# No tag/category pages; the blog is a simple dated archive.
+disableKinds = ["taxonomy", "term"]
+
+[outputs]
+  # The site-wide feed is the blog feed at /blog/index.xml, so the book
+  # excerpt page never shows up in feed readers.
+  home = ["HTML"]
+  section = ["HTML", "RSS"]
+
+[services.rss]
+  limit = 20
+
+[markup.goldmark.renderer]
+  unsafe = true # allow raw HTML inside Markdown posts
+
+[params]
+  description = "Why do intelligent, sincere people see the same world so differently? Explore Think Harder, Steve Isaacson’s informal, argumentative tour through the ideas beneath our disagreements."
+  # Bear Cub loads assets/<themeStyle>.css; assets/site.css in this project
+  # replaces the theme's stylesheet, so the theme can be updated freely.
+  themeStyle = "site"
+  generateSocialCard = false
+  images = ["assets/cover.jpg"]
+  title = "Think Harder"
+  dateFormat = "January 2, 2006"
+
+  # Buy-the-book link. Change this to the direct Amazon product URL when the
+  # listing is available; it is written into the pages at build time.
+  amazonUrl = "https://www.amazon.com/s?k=9798982902108&i=stripbooks"
+  amazonLabel = "Find on Amazon"
+  contactEmail = "steve@steveisaacson.com"
+
+  [params.author]
+    name = "Steve Isaacson"
+    email = "steve@steveisaacson.com" # "Reply by email" link under each post
+
+# Fills the author meta tag on every page.
+[cascade]
+  author = "Steve Isaacson"
