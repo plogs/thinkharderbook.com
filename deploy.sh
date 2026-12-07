@@ -97,8 +97,9 @@ branch and replaced on every deploy. Edit the source there and run \`./deploy.sh
 EOF
 
 # --- 5. Deploy into the production checkout ----------------------------------
-# Everything is replaced except .git and .gitignore.
-rsync_opts=(-a --delete --checksum --exclude=/.git --exclude=/.gitignore)
+# Everything is replaced except .git and .gitignore. Permissions are normalized
+# (the USB drive reports every file as executable).
+rsync_opts=(-rlpt --chmod=D755,F644 --delete --checksum --exclude=/.git --exclude=/.gitignore)
 
 if (( DRY_RUN )); then
   say "Dry run: changes that would be made in $DEPLOY_DIR"
