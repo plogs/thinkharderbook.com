@@ -28,6 +28,12 @@ Recently I was in a discussion with someone who argued that
 Initiative 638 was "an invasion of one's privacy" if the State
 required individuals to disclose their sex.
 
+What's curious is that this is already an [existing practice](https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-638%20fulltext.pdf#page=1).
+Washington state law and school district policies
+*require* students to undergo a routine physical examination prior to
+participation in interscholastic sports, which includes documentation
+of the student's *sex* assigned at birth.
+
 If one's sex is considered private, then it's not clear how we could
 effectively regulate female-only sports.
 
@@ -37,11 +43,18 @@ Yes.
 
 Do we want males competing with females?
 
-No.
+No, because then it wouldn't be female-only.
 
 I think discussion about this issue would quickly die on the vine if
-we could get parents and students to not lie about their sex.
+we could get just parents and students could work with medical
+professionals and help them to check the boxes with no prevaricating.
 
-Or am I wrong?
 
-I'll try to think harder.
+&emsp;&emsp; &#x2610; Male
+
+&emsp;&emsp; &#x2610; Female
+
+
+How hard can it be?
+
+I'll try to think harder. I may be wrong.
