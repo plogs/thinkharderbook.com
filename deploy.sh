@@ -133,7 +133,7 @@ if ! git remote get-url origin >/dev/null 2>&1; then
 fi
 
 echo
-read -r -p "Push to GitHub now? This makes the new version live on thinkharderbook.com. [y/N] " answer
+read -r -p "Push to GitHub now? Make live on thinkharderbook.com. [y/N] " answer
 if [[ "$answer" =~ ^[Yy]$ ]]; then
   git -C "$SRC_DIR" push --quiet origin "$SRC_BRANCH"
   git push --quiet origin "$DEPLOY_BRANCH"
