@@ -7,17 +7,16 @@ draft: false
 summary: "Female athletes and privacy concerns with I-638"
 ---
 
-One of the things to think harder about is Initiative 638 that
-passed recently in Washington state.
-
+One item to think harder about is Initiative 638 that passed recently
+in Washington state.
 You can read the [full text of Washington Initiative 638](https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-638%20fulltext.pdf). It takes
 about three minutes to read.
 
 Washington's Initiative 638 would bar transgender girls from
 competing in K12 interscholastic teams and events designated for
-girls. It would also require every student seeking to compete in
-those girls' events to submit a form signed by a health care provider
-verifying the student's biological sex.
+girls (i.e., females). It would also require every student seeking to
+compete in those girls' events to submit a form signed by a health
+care provider verifying the student's sex.
 
 Voters approved it, but enforcement is on hold. About 56% voted yes
 in November 2026. On December 3, a King County Superior Court judge
@@ -37,17 +36,9 @@ of the student's *sex* assigned at birth.
 If one's sex is considered private, then it's not clear how we could
 effectively regulate female-only sports.
 
-Do we want female-only sports?
-
-Yes.
-
-Do we want males competing with females?
-
-No, because then it wouldn't be female-only.
-
-I think discussion about this issue would quickly die on the vine if
-we could get just parents and students could work with medical
-professionals and help them to check the boxes with no prevaricating.
+These concerns would quickly die on the vine if we could only get
+parents and students to work with their medical professionals and
+encouerage them to check the boxes with no prevaricating.
 
 
 &emsp;&emsp; &#x2610; Male
