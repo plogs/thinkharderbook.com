@@ -7,7 +7,7 @@ draft: false
 summary: "Female athletes and privacy concerns with I-638"
 ---
 
-One of the things to think harder about is the Initiative 638 that
+One of the things to think harder about is Initiative 638 that
 passed recently in Washington state.
 
 You can read the [full text of Washington Initiative 638](https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-638%20fulltext.pdf). It takes
