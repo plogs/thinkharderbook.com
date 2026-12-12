@@ -1,17 +1,19 @@
 ---
-title: "Think Harder Is Now Available"
+title: "Think Harder Is Published and Now Available on Amazon"
 date: 2026-12-11T12:00:00-08:00
-draft: true
+draft: false
 # One or two sentences shown on the homepage, the blog archive, and in RSS.
 # Leave it empty to use the opening words of the post instead.
-summary: "Think Harder: You Might Still Be Wrong is now on Amazon, in paperback and as a Kindle ebook."
+summary: "Think Harder: You Might Still Be Wrong is published and now available on Amazon, in paperback and as a Kindle ebook."
 ---
 
-*Think Harder: You Might Still Be Wrong* is now available on Amazon, in two
-formats:
+*Think Harder: You Might Still Be Wrong* is published, and it's now available
+on Amazon in two formats:
 
 - **[Paperback](https://www.amazon.com/dp/B0HTWH3RBX)**: 250 pages, 5.5 × 8.5 inches
 - **[Kindle ebook](https://www.amazon.com/dp/B0HTX6RKSM)**
+
+It's published by [Think Harder Press](https://thinkharderpress.com/).
 
 The book starts with a question: why do intelligent, sincere people see the
 same world so differently?
