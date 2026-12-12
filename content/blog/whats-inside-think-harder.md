@@ -1,7 +1,7 @@
 ---
 title: "What's Inside Think Harder"
 date: 2026-12-11T09:00:00-08:00
-draft: true
+draft: false
 # One or two sentences shown on the homepage, the blog archive, and in RSS.
 # Leave it empty to use the opening words of the post instead.
 summary: "A quick tour of the book's three parts: the philosophical toolbox, the debates, and a last look at your own convictions."

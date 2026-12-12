@@ -1,7 +1,7 @@
 ---
 title: "Read the Opening of Think Harder for Free"
 date: 2026-12-11T10:00:00-08:00
-draft: true
+draft: false
 # One or two sentences shown on the homepage, the blog archive, and in RSS.
 # Leave it empty to use the opening words of the post instead.
 summary: "Not sure yet? Read the Introduction online, or download the first ten pages as a PDF."
