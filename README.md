@@ -45,7 +45,7 @@ Never edit files in `../thinkharderbook.com` by hand; the next deploy replaces t
 
 | Path | What it is |
 | --- | --- |
-| `hugo.toml` | Site settings, including the Amazon link (`amazonUrl`) |
+| `hugo.toml` | Site settings, including the Amazon links (`paperbackUrl`, `ebookUrl`) |
 | `content/blog/` | Blog posts, one Markdown file each |
 | `content/excerpt.html` | The reading selections page (`/excerpt.html`) |
 | `layouts/index.html` | Homepage (the book page) |

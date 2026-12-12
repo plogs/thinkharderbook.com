@@ -7,7 +7,24 @@
 {{ with site.GetPage "/blog" }}{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="Think Harder blog">{{ end }}{{ end }}
 {{- end }}
 {{- if .IsHome }}
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Think Harder: You Might Still Be Wrong", "alternateName": "Think Harder", "description": "How We Make Sense of the World—and Why We See It Differently. An informal, argumentative tour through the assumptions beneath our disagreements.", "author": {"@type": "Person", "name": "Steve Isaacson", "url": "https://thinkharderbook.com/#author"}, "url": "https://thinkharderbook.com/", "image": "https://thinkharderbook.com/assets/cover.jpg?v=20261201", "isbn": "9798982902108", "publisher": {"@type":"Organization","name":"Think Harder Press","url":"https://thinkharderpress.com/"}, "numberOfPages": 250, "bookFormat": "https://schema.org/Paperback", "inLanguage": "en", "copyrightYear": 2026}</script>
+{{- $p := site.Params }}
+{{- $ld := dict
+  "@context" "https://schema.org"
+  "@type" "Book"
+  "name" "Think Harder: You Might Still Be Wrong"
+  "alternateName" "Think Harder"
+  "description" "How We Make Sense of the World—and Why We See It Differently. An informal, argumentative tour through the assumptions beneath our disagreements."
+  "author" (dict "@type" "Person" "name" "Steve Isaacson" "url" "https://thinkharderbook.com/#author")
+  "url" "https://thinkharderbook.com/"
+  "image" "https://thinkharderbook.com/assets/cover.jpg?v=20261201"
+  "publisher" (dict "@type" "Organization" "name" "Think Harder Press" "url" "https://thinkharderpress.com/")
+  "inLanguage" "en"
+  "copyrightYear" 2026
+  "workExample" (slice
+    (dict "@type" "Book" "bookFormat" "https://schema.org/Paperback" "isbn" "9798982902108" "numberOfPages" 250 "url" $p.paperbackUrl)
+    (dict "@type" "Book" "bookFormat" "https://schema.org/EBook" "url" $p.ebookUrl))
+}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
 {{- end }}
 {{- if eq .Layout "excerpt" }}
 {{ $js := resources.Get "js/app.js" | minify | fingerprint }}

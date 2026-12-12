@@ -30,10 +30,10 @@ disableKinds = ["taxonomy", "term"]
   title = "Think Harder"
   dateFormat = "January 2, 2006"
 
-  # Buy-the-book link. Change this to the direct Amazon product URL when the
-  # listing is available; it is written into the pages at build time.
-  amazonUrl = "https://www.amazon.com/s?k=9798982902108&i=stripbooks"
-  amazonLabel = "Find on Amazon"
+  # Amazon product pages. These are written into the homepage, the excerpt
+  # page and the search-engine data at build time.
+  paperbackUrl = "https://www.amazon.com/dp/B0HTWH3RBX"
+  ebookUrl = "https://www.amazon.com/dp/B0HTX6RKSM"
   contactEmail = "steve@steveisaacson.com"
 
   [params.author]
