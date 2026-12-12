@@ -3,6 +3,7 @@
 #
 #   ./deploy.sh            build, bundle, copy into ../thinkharderbook.com, commit,
 #                          then ask before pushing to GitHub (which makes it live)
+#   ./deploy.sh --yes      same, but push without asking (goes live immediately)
 #   ./deploy.sh --dry-run  build and bundle, then only list what would change
 #
 # Source:      this directory, branch "hugo-source"
@@ -18,13 +19,16 @@ DEPLOY_DIR="${DEPLOY_DIR:-$(cd "$SRC_DIR/.." && pwd)/thinkharderbook.com}"
 SRC_BRANCH="hugo-source"
 DEPLOY_BRANCH="master"
 DRY_RUN=0
+ASSUME_YES=0
 
-case "${1:-}" in
-  "") ;;
-  --dry-run|-n) DRY_RUN=1 ;;
-  -h|--help) sed -n '2,13p' "$0"; exit 0 ;;
-  *) echo "Unknown option: $1 (try --help)" >&2; exit 2 ;;
-esac
+for arg in "$@"; do
+  case "$arg" in
+    --dry-run|-n) DRY_RUN=1 ;;
+    --yes|-y)     ASSUME_YES=1 ;;
+    -h|--help)    sed -n '2,14p' "$0"; exit 0 ;;
+    *) echo "Unknown option: $arg (try --help)" >&2; exit 2 ;;
+  esac
+done
 
 say()  { printf '\n==> %s\n' "$*"; }
 fail() { printf '\nERROR: %s\n' "$*" >&2; exit 1; }
@@ -133,7 +137,12 @@ if ! git remote get-url origin >/dev/null 2>&1; then
 fi
 
 echo
-read -r -p "Push to GitHub now? Make live on thinkharderbook.com. [y/N] " answer
+if (( ASSUME_YES )); then
+  answer=y
+  echo "--yes given: pushing to GitHub (makes it live on thinkharderbook.com)."
+else
+  read -r -p "Push to GitHub now? Make live on thinkharderbook.com. [y/N] " answer
+fi
 if [[ "$answer" =~ ^[Yy]$ ]]; then
   git -C "$SRC_DIR" push --quiet origin "$SRC_BRANCH"
   git push --quiet origin "$DEPLOY_BRANCH"

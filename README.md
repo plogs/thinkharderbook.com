@@ -34,9 +34,11 @@ by GitHub Pages.
    ```sh
    ./deploy.sh --dry-run   # optional: build and list what would change
    ./deploy.sh             # build, bundle, copy into ../thinkharderbook.com, commit
+   ./deploy.sh --yes       # same, then push without asking (goes live right away)
    ```
 
-   It asks before pushing. Answer `y` to push both branches and make the site live.
+   Without `--yes` it asks before pushing. Answer `y` to push both branches and make
+   the site live.
 
 Each deploy keeps a bundle of the built site in `dist/` (not committed).
 Never edit files in `../thinkharderbook.com` by hand; the next deploy replaces them.
