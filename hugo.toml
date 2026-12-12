@@ -34,6 +34,8 @@ disableKinds = ["taxonomy", "term"]
   # page and the search-engine data at build time.
   paperbackUrl = "https://www.amazon.com/dp/B0HTWH3RBX"
   ebookUrl = "https://www.amazon.com/dp/B0HTX6RKSM"
+  # Goodreads page, used in the review invitation (layouts/partials/review-invite.html).
+  goodreadsUrl = "https://www.goodreads.com/book/show/268320988"
   contactEmail = "steve@steveisaacson.com"
 
   [params.author]
