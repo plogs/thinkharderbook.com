@@ -110,3 +110,7 @@ body>header{position:-webkit-sticky;position:sticky;top:0;z-index:40;background:
 .button-outline:hover{background:#ffffff1a}
 .get-book-sample{margin:18px 0 0}
 .reader-buy{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;margin:4px 0 14px!important}
+
+/* Footer links (Think Harder Press, RSS) look like links */
+.site-footer p a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.site-footer p a:hover{color:var(--ink)}
