@@ -57,6 +57,7 @@ Never edit files in `../thinkharderbook.com` by hand; the next deploy replaces t
 | `layouts/_default/baseof.html` | The theme's page skeleton, plus a version tag so browsers fetch new CSS after a deploy |
 | `layouts/_default/rss.xml` | The RSS feed (the theme's, plus the review invitation) |
 | `layouts/blog/` | Blog archive and post templates |
+| `layouts/shortcodes/book-contents.html` | Book-style table of contents for posts (`{{< book-contents >}}`) |
 | `assets/site.css` | All site styles (replaces the theme's stylesheet) |
 | `static/` | Files copied as-is: images, fonts, sample PDF, CNAME, favicon |
 | `deploy.sh` | Builds, bundles and deploys the site to `../thinkharderbook.com` |

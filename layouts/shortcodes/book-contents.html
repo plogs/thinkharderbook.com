@@ -1,0 +1,15 @@
+{{- /* Book-style table of contents. One chapter per line:
+         number | title | page | optional subtitle
+       Leave the number blank for unnumbered entries such as the Introduction.
+       Optional part="Part I" title="..." adds a heading above the list. */ -}}
+{{- with .Get "title" }}
+<h2 class="toc-heading">{{ with $.Get "part" }}<span class="toc-part">{{ . }}</span><br>{{ end }}{{ . }}</h2>
+{{- end }}
+<ol class="toc-list">
+{{- range split (trim .Inner "\n ") "\n" }}
+{{- $f := split . "|" }}
+{{- if lt (len $f) 3 }}{{ errorf "book-contents: expected 'number | title | page' but got %q (%s)" . $.Position }}{{ end }}
+{{- $num := trim (index $f 0) " " }}
+<li{{ with $num }} value="{{ . }}"{{ else }} class="toc-plain"{{ end }}><span class="toc-title">{{ trim (index $f 1) " " }}{{ if gt (len $f) 3 }} <span class="toc-sub">{{ trim (index $f 3) " " }}</span>{{ end }}</span> <span class="toc-page"><span class="toc-p">page </span>{{ trim (index $f 2) " " }}</span></li>
+{{- end }}
+</ol>
