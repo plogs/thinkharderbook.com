@@ -47,11 +47,12 @@ Never edit files in `../thinkharderbook.com` by hand; the next deploy replaces t
 
 | Path | What it is |
 | --- | --- |
-| `hugo.toml` | Site settings, including the Amazon and Goodreads links (`paperbackUrl`, `ebookUrl`, `goodreadsUrl`) |
+| `hugo.toml` | Site settings, including the Amazon and Goodreads links (`paperbackUrl`, `ebookUrl`, `goodreadsUrl`) and the homepage video (`introVideoId`) |
 | `content/blog/` | Blog posts, one Markdown file each |
 | `content/excerpt.html` | The reading selections page (`/excerpt.html`) |
 | `layouts/index.html` | Homepage (the book page) |
 | `layouts/partials/` | Header, footer, recent-posts list, head tags |
+| `layouts/partials/intro-video.html` | The featured video section on the homepage |
 | `layouts/partials/review-invite.html` | The review invitation shown after every post, in RSS, and on the homepage |
 | `layouts/_default/rss.xml` | The RSS feed (the theme's, plus the review invitation) |
 | `layouts/blog/` | Blog archive and post templates |
