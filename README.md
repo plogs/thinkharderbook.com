@@ -54,6 +54,7 @@ Never edit files in `../thinkharderbook.com` by hand; the next deploy replaces t
 | `layouts/partials/` | Header, footer, recent-posts list, head tags |
 | `layouts/partials/intro-video.html` | The featured video section on the homepage |
 | `layouts/partials/review-invite.html` | The review invitation shown after every post, in RSS, and on the homepage |
+| `layouts/_default/baseof.html` | The theme's page skeleton, plus a version tag so browsers fetch new CSS after a deploy |
 | `layouts/_default/rss.xml` | The RSS feed (the theme's, plus the review invitation) |
 | `layouts/blog/` | Blog archive and post templates |
 | `assets/site.css` | All site styles (replaces the theme's stylesheet) |
