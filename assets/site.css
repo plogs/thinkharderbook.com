@@ -169,3 +169,9 @@ td {
 tbody tr:nth-child(even) {
     background-color: rgba(0, 0, 0, 0.03);
 }
+
+/* Tables on phones: tighter, and they scroll on their own if still too wide */
+@media(max-width:600px){
+  .post-body table{display:block;max-width:100%;overflow-x:auto;font-size:14px;line-height:1.35}
+  .post-body th,.post-body td{padding:7px 6px}
+}

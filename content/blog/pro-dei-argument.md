@@ -45,7 +45,7 @@ Unequal distributions in non-power areas are okay.
 > 
 > The following table compares the racial composition of the
 > U.S. workforce[^bls] with that of NBA players during the
-> 2022\u20132023 season.[^nba]
+> 2022–2023 season.[^nba]
 > 
 > | Race  | Workforce | NBA Players | Representation Ratio |
 > |:------|----------:|------------:|---------------------:|
