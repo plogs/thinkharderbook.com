@@ -31,10 +31,10 @@ past injustices.) Unequal distribution is the problem.
 > - Asian workers are <span style="color: red;">underrepresented</span> by approximately 7%.
 > - Black workers are <span style="color: red;">underrepresented</span> by approximately 56%.
 > 
-> A representation ratio of 1.00 indicates proportional representation.
-> 
 > The representation ratio is calculated by dividing each group's
 > percentage of chief executives by its percentage of the workforce.
+> 
+> A representation ratio of 1.00 indicates proportional representation.
 
 
 ## NOT A PROBLEM: Unequal distributions in non-power areas
@@ -53,15 +53,14 @@ Unequal distributions in non-power areas are okay.
 > | White |     75.7% |       17.5% |                 0.23 |
 > | Asian |      7.5% |        0.2% |                 0.03 |
 > 
+> - Black players are <span style="color: green;">overrepresented</span> by approximately **454%**.
+> - White players are <span style="color: red;">underrepresented</span> by approximately 77%.
+> - Asian players are <span style="color: red;">underrepresented</span> by approximately 97%.
+> 
 > The representation ratio is calculated by dividing each group's
 > percentage of NBA players by its percentage of the workforce.
 > 
 > A representation ratio of 1.00 indicates proportional representation.
-> 
-> - Black players are <span style="color: green;">overrepresented</span> by approximately **454%**.
-> - White players are <span style="color: red;">underrepresented</span> by approximately 77%.
-> - Asian players are <span style="color: red;">underrepresented</span> by approximately 97%.
-
 
 
 ## SOLUTION: DEI --- Preferential hiring
@@ -70,8 +69,8 @@ When two candidates are equally qualified, give preference to the
 candidate whose racial or sex group is more underrepresented in the
 occupation relative to that group's share of the general population.
 
-The percentages don't have to be exact. We just do this until the
-percentages are no longer _completely_ out-of-whack.
+The problem percentages don't have to be exact. We just do this until
+the percentages are no longer way out-of-whack.
 
 
 
