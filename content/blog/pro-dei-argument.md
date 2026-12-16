@@ -1,10 +1,98 @@
 ---
-title: "Understanding the Pro DEI Argument"
+title: "The Pro DEI Argument"
 date: 2026-12-15T16:11:44-08:00
-draft: true
+draft: false
 # One or two sentences shown on the homepage, the blog archive, and in RSS.
 # Leave it empty to use the opening words of the post instead.
-summary: ""
+summary: "Understanding the Pro DEI Argument"
 ---
 
-Write your post here, in Markdown.
+## PROBLEM: Unequal Distribution
+
+When we look out at the world we see that the distribution of people
+in power does not resemble the distribution of citizens in the
+country. By _distribution_ we mean citizens categorized in terms of
+race and sex. (Note that this is a _now_ problem, regardless of
+past injustices.)
+
+
+> ### Representation Relative to the Workforce
+> 
+> The following table compares the racial composition of the U.S.
+> workforce with that of chief executives in 2025.[^bls]
+> 
+> | Race  | Workforce | Chief Executives | Representation Ratio |
+> |:------|----------:|-----------------:|---------------------:|
+> | White |     75.7% |            85.3% |                 1.13 |
+> | Black |     12.7% |             5.6% |                 0.44 |
+> | Asian |      7.5% |             7.0% |                 0.93 |
+> 
+> The representation ratio is calculated by dividing each group's
+> percentage of chief executives by its percentage of the workforce.
+> 
+> A representation ratio of 1.00 indicates proportional representation.
+> 
+> - White workers are overrepresented by approximately 13%.
+> - Black workers are underrepresented by approximately 56%.
+> - Asian workers are underrepresented by approximately 7%.
+
+
+## NOT A PROBLEM: Unequal distributions in non-power areas
+
+Unequal distributions in non-power areas are okay.
+
+> ### Representation in the NBA
+> 
+> The following table compares the racial composition of the
+> U.S. workforce[^bls] with that of NBA players during the
+> 2022\u20132023 season.[^nba]
+> 
+> | Race  | Workforce | NBA Players | Representation Ratio |
+> |:------|----------:|------------:|---------------------:|
+> | White |     75.7% |       17.5% |                 0.23 |
+> | Black |     12.7% |       70.4% |                 5.54 |
+> | Asian |      7.5% |        0.2% |                 0.03 |
+> 
+> The representation ratio is calculated by dividing each group's
+> percentage of NBA players by its percentage of the workforce.
+> 
+> A representation ratio of 1.00 indicates proportional representation.
+> 
+> - White players are underrepresented by approximately 77%.
+> - Black players are overrepresented by approximately 454%.
+> - Asian players are underrepresented by approximately 97%.
+
+
+
+## SOLUTION: DEI --- Preferential hiring
+
+> When two candidates are equally qualified, give preference to the
+> candidate whose racial or sex group is more underrepresented in the
+> occupation relative to that group's share of the general
+> population.
+
+
+
+
+
+
+
+
+
+
+
+
+[^bls]: U.S. Bureau of Labor Statistics, *Labor Force Statistics
+    from the Current Population Survey*, 2025 Annual Averages,
+    Table 11, [Employed people by detailed occupation, sex, race,
+    and Hispanic or Latino ethnicity](https://www.bls.gov/cps/cpsaat11.htm).
+
+[^nba]: The Institute for Diversity and Ethics in Sport (TIDES),
+    University of Central Florida,
+    [The 2023 Racial and Gender Report Card: National Basketball Association](https://www.scribd.com/document/1043653404/NBA),
+    Appendix III, "Players," p. 59.
+
+
+
+
+

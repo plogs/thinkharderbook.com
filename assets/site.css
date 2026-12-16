@@ -144,3 +144,28 @@ body>header{position:-webkit-sticky;position:sticky;top:0;z-index:40;background:
 .toc-page{color:var(--muted);font-family:var(--sans);font-size:.8em;font-variant-numeric:tabular-nums;text-align:right}
 .toc-p{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:760px){.post-body .toc-heading{font-size:28px;margin-top:42px}.post-body .toc-list{font-size:18px}.toc-list li{grid-template-columns:1.8em minmax(0,1fr) auto}}
+
+
+table {
+    border-collapse: collapse;
+    margin: 1em 0;
+    font-style: normal;
+}
+
+th, td {
+    padding: 6px 18px;
+}
+
+th {
+    font-weight: bold;
+    border-bottom: 2px solid #888;
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+td {
+    border-bottom: 1px solid #ccc;
+}
+
+tbody tr:nth-child(even) {
+    background-color: rgba(0, 0, 0, 0.03);
+}
