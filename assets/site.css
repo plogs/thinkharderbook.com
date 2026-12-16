@@ -115,13 +115,10 @@ body>header{position:-webkit-sticky;position:sticky;top:0;z-index:40;background:
 .site-footer p a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .site-footer p a:hover{color:var(--ink)}
 
-/* Review invitation (blog posts and the homepage's Get the Book section) */
-.review-invite{margin:48px 0 0;padding:4px 0 4px 22px;border-left:2px solid var(--rust);font-size:15px;line-height:1.7;color:var(--muted)}
-.review-invite a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.review-invite a:hover{color:var(--rust)}
-.get-book-section .review-invite{margin:26px 0 0;border-color:#e8c77a;font-size:13px;color:#c5d2da}
-.get-book-section .review-invite a{color:#fff4dc}
-.get-book-section .review-invite a:hover{color:#e8c77a}
+/* Review invitation (the homepage's Get the Book section) */
+.review-invite{margin:26px 0 0;padding:4px 0 4px 22px;border-left:2px solid #e8c77a;font-size:13px;line-height:1.7;color:#c5d2da}
+.review-invite a{color:#fff4dc;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.review-invite a:hover{color:#e8c77a}
 
 /* Featured video at the top of the homepage */
 .video-section{background:#e8e4da;padding:36px 0;border-bottom:1px solid var(--rule)}
