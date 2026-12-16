@@ -13,7 +13,7 @@ When we look out at the world we see that the distribution of people
 in power does not resemble the distribution of citizens in the
 country. By _distribution_ we mean citizens categorized in terms of
 race and sex. (Note that this is a _now_ problem, regardless of
-past injustices.)
+past injustices.) Unequal distribution is the problem.
 
 
 > ### Representation Relative to the Workforce
@@ -24,17 +24,17 @@ past injustices.)
 > | Race  | Workforce | Chief Executives | Representation Ratio |
 > |:------|----------:|-----------------:|---------------------:|
 > | White |     75.7% |            85.3% |                 1.13 |
-> | Black |     12.7% |             5.6% |                 0.44 |
 > | Asian |      7.5% |             7.0% |                 0.93 |
+> | Black |     12.7% |             5.6% |                 0.44 |
 > 
-> The representation ratio is calculated by dividing each group's
-> percentage of chief executives by its percentage of the workforce.
+> - White workers are <span style="color: green;">overrepresented</span> by approximately 13%.
+> - Asian workers are <span style="color: red;">underrepresented</span> by approximately 7%.
+> - Black workers are <span style="color: red;">underrepresented</span> by approximately 56%.
 > 
 > A representation ratio of 1.00 indicates proportional representation.
 > 
-> - White workers are overrepresented by approximately 13%.
-> - Black workers are underrepresented by approximately 56%.
-> - Asian workers are underrepresented by approximately 7%.
+> The representation ratio is calculated by dividing each group's
+> percentage of chief executives by its percentage of the workforce.
 
 
 ## NOT A PROBLEM: Unequal distributions in non-power areas
@@ -49,8 +49,8 @@ Unequal distributions in non-power areas are okay.
 > 
 > | Race  | Workforce | NBA Players | Representation Ratio |
 > |:------|----------:|------------:|---------------------:|
-> | White |     75.7% |       17.5% |                 0.23 |
 > | Black |     12.7% |       70.4% |                 5.54 |
+> | White |     75.7% |       17.5% |                 0.23 |
 > | Asian |      7.5% |        0.2% |                 0.03 |
 > 
 > The representation ratio is calculated by dividing each group's
@@ -58,9 +58,9 @@ Unequal distributions in non-power areas are okay.
 > 
 > A representation ratio of 1.00 indicates proportional representation.
 > 
-> - White players are underrepresented by approximately 77%.
-> - Black players are overrepresented by approximately 454%.
-> - Asian players are underrepresented by approximately 97%.
+> - Black players are <span style="color: green;">overrepresented</span> by approximately **454%**.
+> - White players are <span style="color: red;">underrepresented</span> by approximately 77%.
+> - Asian players are <span style="color: red;">underrepresented</span> by approximately 97%.
 
 
 
@@ -70,8 +70,8 @@ When two candidates are equally qualified, give preference to the
 candidate whose racial or sex group is more underrepresented in the
 occupation relative to that group's share of the general population.
 
-The percentages don't have to be exact. Just do this until they are
-no longer completely out-of-whack.
+The percentages don't have to be exact. We just do this until the
+percentages are no longer _completely_ out-of-whack.
 
 
 
