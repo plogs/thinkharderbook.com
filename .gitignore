@@ -6,3 +6,6 @@ assets/qtm.pdf
 /resources/_gen/
 .hugo_build.lock
 /dist/
+
+# vim temporary files
+.*.sw?
