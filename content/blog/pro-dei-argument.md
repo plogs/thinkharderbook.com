@@ -66,10 +66,12 @@ Unequal distributions in non-power areas are okay.
 
 ## SOLUTION: DEI --- Preferential hiring
 
-> When two candidates are equally qualified, give preference to the
-> candidate whose racial or sex group is more underrepresented in the
-> occupation relative to that group's share of the general
-> population.
+When two candidates are equally qualified, give preference to the
+candidate whose racial or sex group is more underrepresented in the
+occupation relative to that group's share of the general population.
+
+The percentages don't have to be exact. Just do this until they are
+no longer completely out-of-whack.
 
 
 
