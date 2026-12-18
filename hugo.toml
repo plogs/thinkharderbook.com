@@ -45,6 +45,35 @@ disableKinds = ["taxonomy", "term"]
     name = "Steve Isaacson"
     email = "steve@steveisaacson.com" # "Reply by email" link under each post
 
+  # The book and its published editions. One place for these facts: they feed the
+  # search-engine data (layouts/partials/book-jsonld.html) and the ISBN and page
+  # count shown in the homepage's Get the Book section.
+  # List an edition here only once it is on sale. Leave isbn = "" for an edition
+  # published without one (the Kindle ebook has none; 979-8-9829021-2-2 is the
+  # unreleased EPUB edition's ISBN). Dates are YYYY-MM-DD. Keep key names one
+  # lowercase word: Hugo keeps the case of keys inside editions, so camelCase breaks.
+  [params.book]
+    name = "Think Harder: You Might Still Be Wrong"
+    subtitle = "How We Make Sense of the World—and Why We See It Differently"
+    publisher = "Think Harder Press"
+    publisherUrl = "https://thinkharderpress.com/"
+    published = "2026-12-04" # the first edition (Kindle) came out first
+
+    [[params.book.editions]]
+      id = "paperback"
+      format = "Paperback"   # a schema.org BookFormatType: Paperback, Hardcover, EBook, AudiobookFormat
+      isbn = "979-8-9829021-0-8"
+      pages = 250
+      published = "2026-12-12"
+      link = "paperbackUrl"  # which Amazon link above is this edition's
+
+    [[params.book.editions]]
+      id = "kindle"
+      format = "EBook"
+      isbn = ""
+      published = "2026-12-04"
+      link = "ebookUrl"
+
 # Fills the author meta tag on every page.
 [cascade]
   author = "Steve Isaacson"

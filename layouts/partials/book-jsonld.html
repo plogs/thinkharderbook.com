@@ -1,0 +1,46 @@
+{{- /* Search-engine data (schema.org JSON-LD) for the homepage: the book as a work, one record
+       per published edition, the author and the publisher, linked by @id. The facts come from
+       [params.book] in hugo.toml; edit them there, not here. */ -}}
+{{- $b := site.Params.book -}}
+{{- $home := "https://thinkharderbook.com/" -}}
+{{- $bookId := print $home "#book" -}}
+{{- $authorId := print $home "#steve-isaacson" -}}
+{{- $pubId := print $b.publisherurl "#organization" -}}
+{{- $editionRefs := slice -}}
+{{- $editions := slice -}}
+{{- range $b.editions -}}
+  {{- $id := print $home "#" .id -}}
+  {{- $editionRefs = $editionRefs | append (dict "@id" $id) -}}
+  {{- $e := dict
+    "@type" "Book"
+    "@id" $id
+    "exampleOfWork" (dict "@id" $bookId)
+    "name" $b.name
+    "bookFormat" (print "https://schema.org/" .format)
+    "author" (dict "@id" $authorId)
+    "publisher" (dict "@id" $pubId)
+    "datePublished" .published
+  -}}
+  {{- with .isbn }}{{ $e = merge $e (dict "isbn" (replace . "-" "")) }}{{ end -}}
+  {{- with .pages }}{{ $e = merge $e (dict "numberOfPages" .) }}{{ end -}}
+  {{- with .link }}{{ with index site.Params (lower .) }}{{ $e = merge $e (dict "url" .) }}{{ end }}{{ end -}}
+  {{- $editions = $editions | append $e -}}
+{{- end -}}
+{{- $work := dict
+  "@type" "Book"
+  "@id" $bookId
+  "name" $b.name
+  "alternativeHeadline" $b.subtitle
+  "description" site.Params.description
+  "author" (dict "@id" $authorId)
+  "publisher" (dict "@id" $pubId)
+  "datePublished" $b.published
+  "inLanguage" "en"
+  "url" $home
+  "image" (print $home "assets/cover.jpg")
+  "workExample" $editionRefs
+-}}
+{{- $person := dict "@type" "Person" "@id" $authorId "name" site.Params.author.name "url" (print $home "#author") -}}
+{{- $org := dict "@type" "Organization" "@id" $pubId "name" $b.publisher "url" $b.publisherurl -}}
+{{- $graph := slice $work | append $editions | append (slice $person $org) -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>

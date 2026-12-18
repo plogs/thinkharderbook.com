@@ -9,3 +9,7 @@ assets/qtm.pdf
 
 # vim temporary files
 .*.sw?
+
+# Local notes and task files (not part of the site)
+/.resume
+/tasks/

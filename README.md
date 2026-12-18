@@ -48,11 +48,14 @@ Never edit files in `../thinkharderbook.com` by hand; the next deploy replaces t
 | Path | What it is |
 | --- | --- |
 | `hugo.toml` | Site settings, including the Amazon and Goodreads links (`paperbackUrl`, `ebookUrl`, `goodreadsUrl`) and the homepage video (`introVideoId`) |
+| `hugo.toml` → `[params.book]` | The book's editions: format, ISBN, pages, publication date. Add an edition here when it goes on sale; it feeds the search-engine data and the ISBN shown on the homepage |
 | `content/blog/` | Blog posts, one Markdown file each |
 | `content/excerpt.html` | The reading selections page (`/excerpt.html`) |
 | `layouts/index.html` | Homepage (the book page) |
 | `layouts/partials/` | Header, footer, recent-posts list, head tags |
 | `layouts/partials/intro-video.html` | The featured video section on the homepage |
+| `layouts/partials/book-jsonld.html` | Search-engine data (schema.org) for the book, built from `[params.book]` |
+| `layouts/partials/seo_tags.html` | The theme's meta tags, minus Hugo's built-in microdata |
 | `layouts/partials/review-invite.html` | The review invitation at the bottom of the homepage |
 | `layouts/_default/baseof.html` | The theme's page skeleton, plus a version tag so browsers fetch new CSS after a deploy |
 | `layouts/blog/` | Blog archive and post templates |
