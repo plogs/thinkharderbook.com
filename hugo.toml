@@ -26,7 +26,9 @@ disableKinds = ["taxonomy", "term"]
   # replaces the theme's stylesheet, so the theme can be updated freely.
   themeStyle = "site"
   generateSocialCard = false
-  images = ["assets/cover.jpg"]
+  # Picture shown when a page is shared on social media (1200×630). Its size and
+  # description are in layouts/partials/custom_head.html.
+  images = ["assets/share.jpg"]
   title = "Think Harder"
   dateFormat = "January 2, 2006"
 

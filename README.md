@@ -62,6 +62,7 @@ Never edit files in `../thinkharderbook.com` by hand; the next deploy replaces t
 | `layouts/shortcodes/book-contents.html` | Book-style table of contents for posts (`{{< book-contents >}}`) |
 | `assets/site.css` | All site styles (replaces the theme's stylesheet) |
 | `static/` | Files copied as-is: images, fonts, sample PDF, CNAME, favicon |
+| `static/assets/share.jpg` | The 1200×630 picture shown when a page is shared on social media (set by `images` in `hugo.toml`) |
 | `deploy.sh` | Builds, bundles and deploys the site to `../thinkharderbook.com` |
 | `themes/hugo-bearcub/` | The theme, as a git submodule. Don't edit it |
 

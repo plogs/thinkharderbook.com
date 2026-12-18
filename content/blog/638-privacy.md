@@ -4,7 +4,7 @@ date: 2026-12-07T14:51:17-08:00
 draft: false
 # One or two sentences shown on the homepage, the blog archive, and in RSS.
 # Leave it empty to use the opening words of the post instead.
-summary: "Female athletes and privacy concerns with I-638"
+summary: "Does Washington's Initiative 638 invade students' privacy by requiring them to verify their sex for girls' sports? Schools already record sex on routine sports physicals."
 ---
 
 One item to think harder about is Initiative 638 that passed recently

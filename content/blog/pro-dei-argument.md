@@ -4,7 +4,7 @@ date: 2026-12-15T16:11:44-08:00
 draft: false
 # One or two sentences shown on the homepage, the blog archive, and in RSS.
 # Leave it empty to use the opening words of the post instead.
-summary: "Understanding the Pro DEI Argument"
+summary: "The pro-DEI argument in three steps: unequal representation in positions of power is the problem, imbalance elsewhere (like the NBA) is not, and the fix is preferential hiring between equally qualified candidates."
 ---
 
 ## PROBLEM: Unequal Distribution
