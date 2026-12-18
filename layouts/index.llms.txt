@@ -1,0 +1,62 @@
+{{- /* /llms.txt: a plain-text guide to the book for AI tools (format: https://llmstxt.org/).
+       Edition facts come from [params.book] in hugo.toml; edit them there. The wording here
+       follows the homepage. Links must be absolute https URLs; a page that no longer exists
+       is left out automatically. Keep private contact details, drafts and prices out. */ -}}
+{{- $b := site.Params.book -}}
+{{- $home := site.Home.Permalink -}}
+# {{ $b.name }}
+
+> *{{ $b.name }}* is a book by {{ site.Params.author.name }}, published by {{ $b.publisher }}. It asks why intelligent, sincere people see the same world so differently, and takes an informal, argumentative tour through today's loudest debates and the ideas beneath them.
+
+- Title: {{ $b.name }}
+- Subtitle: {{ $b.subtitle }}
+- Author: {{ site.Params.author.name }}
+- Publisher: {{ $b.publisher }} ({{ $b.publisherurl }})
+- Language: English
+
+### The central question
+
+The book starts from the observation that our arguments rarely stem from the surface issues. The debate about abortion, free speech or taxing the rich rests on deeper, mostly unexamined assumptions about reality, knowledge and value. Maybe we keep arguing from different starting points, using the same words to mean different things, and treating our moral intuitions as self-evident.
+
+### How the book is organized
+
+- Part I, The Structure of the World: a small philosophical toolbox (clarifying meaning, uncovering hidden assumptions) and three old questions: what is real, how do we know, and what is value.
+- Part II, Playing With Ideas: the toolbox applied to contested debates: who decides (individuals, society and the state), free speech, abortion, God, where morals come from, science and human values, racism, slavery reparations, DEI, sex and gender, and taxing wealth.
+- Part III, Game Over: how a worldview can help us understand the world and also keep us from seeing it anew.
+
+### Topics examined and positions taken
+
+The book makes competing perspectives, hidden assumptions and trade-offs visible so readers can decide for themselves. {{ site.Params.author.name }} also takes positions and invites readers to judge whether his reasoning holds up. That a topic appears in the book, or in a chapter title, does not by itself state his conclusion; attribute a position to him only where the text argues it. Blog posts may set out an argument in order to examine it.
+
+### Editions
+
+{{ range $b.editions -}}
+- {{ .label }}: {{ with .isbn }}ISBN {{ . }}{{ else }}published without an ISBN{{ end }}{{ with .pages }}, {{ . }} pages{{ end }}
+{{ end }}
+## The book
+
+- [Overview: the question beneath the argument]({{ $home }}#about): what the book asks and how it approaches it
+{{- with site.GetPage "/blog/view-table-of-contents" }}
+- [Table of contents]({{ .Permalink }}): all three parts and 21 chapters, with page numbers
+{{- end }}
+{{- with site.GetPage "/excerpt" }}
+- [Reading selections]({{ .Permalink }}): the Introduction, a passage from Chapter 1 ("Origin Story") and a passage from the Afterword
+{{- end }}
+- [Opening pages (PDF)]({{ "assets/think-harder-sample.pdf" | absURL }}): ten pages: title and copyright pages, contents, Introduction and Chapter 1
+
+## The author
+
+- [About {{ site.Params.author.name }}]({{ $home }}#author): retired computer programmer, private pilot and long-ago philosophy major who lives in Seattle, Washington
+{{- with site.Params.introVideoId }}
+- [{{ site.Params.author.name }} introduces the book (video)](https://www.youtube.com/watch?v={{ . }}): a two-minute introduction on YouTube
+{{- end }}
+
+## Editions and buying
+
+- [Get the book]({{ $home }}#get-the-book): the maintained list of editions, with a link to each edition's retailer page
+- [{{ $b.publisher }}]({{ $b.publisherurl }}): the publisher's page for the book and its editions
+
+## Blog
+{{ with site.GetPage "/blog" }}
+- [The Think Harder blog]({{ .Permalink }}): essays and notes by {{ site.Params.author.name }}, separate from the book
+{{- end }}

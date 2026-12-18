@@ -55,6 +55,7 @@ Never edit files in `../thinkharderbook.com` by hand; the next deploy replaces t
 | `layouts/partials/` | Header, footer, recent-posts list, head tags |
 | `layouts/partials/intro-video.html` | The featured video section on the homepage |
 | `layouts/partials/book-jsonld.html` | Search-engine data (schema.org) for the book, built from `[params.book]` |
+| `layouts/index.llms.txt` | `/llms.txt`, a plain-text guide to the book for AI tools. Editions come from `[params.book]`; the wording is in the template |
 | `layouts/partials/seo_tags.html` | The theme's meta tags, minus Hugo's built-in microdata |
 | `layouts/partials/review-invite.html` | The review invitation at the bottom of the homepage |
 | `layouts/_default/baseof.html` | The theme's page skeleton, plus a version tag so browsers fetch new CSS after a deploy |

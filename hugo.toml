@@ -11,8 +11,16 @@ disableKinds = ["taxonomy", "term"]
 [outputs]
   # The site-wide feed is the blog feed at /blog/index.xml, so the book
   # excerpt page never shows up in feed readers.
-  home = ["HTML"]
+  # "llms" adds /llms.txt, a plain-text guide to the book for AI tools
+  # (layouts/index.llms.txt).
+  home = ["HTML", "llms"]
   section = ["HTML", "RSS"]
+
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true # no <link rel="alternate"> to it in page heads
 
 [services.rss]
   limit = 20
@@ -48,8 +56,9 @@ disableKinds = ["taxonomy", "term"]
     email = "steve@steveisaacson.com" # "Reply by email" link under each post
 
   # The book and its published editions. One place for these facts: they feed the
-  # search-engine data (layouts/partials/book-jsonld.html) and the ISBN and page
-  # count shown in the homepage's Get the Book section.
+  # search-engine data (layouts/partials/book-jsonld.html), the guide for AI tools
+  # (layouts/index.llms.txt), and the ISBN and page count shown in the homepage's
+  # Get the Book section.
   # List an edition here only once it is on sale. Leave isbn = "" for an edition
   # published without one (the Kindle ebook has none; 979-8-9829021-2-2 is the
   # unreleased EPUB edition's ISBN). Dates are YYYY-MM-DD. Keep key names one
@@ -63,6 +72,7 @@ disableKinds = ["taxonomy", "term"]
 
     [[params.book.editions]]
       id = "paperback"
+      label = "Paperback"    # the name readers see (llms.txt)
       format = "Paperback"   # a schema.org BookFormatType: Paperback, Hardcover, EBook, AudiobookFormat
       isbn = "979-8-9829021-0-8"
       pages = 250
@@ -71,6 +81,7 @@ disableKinds = ["taxonomy", "term"]
 
     [[params.book.editions]]
       id = "kindle"
+      label = "Kindle ebook"
       format = "EBook"
       isbn = ""
       published = "2026-12-04"
