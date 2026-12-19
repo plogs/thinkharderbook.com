@@ -16,28 +16,49 @@ race and sex. (Note that this is a _now_ problem, regardless of
 past injustices.) Unequal distribution is the problem.
 
 
-> ### Representation Relative to the Workforce
-> 
-> The following table compares the racial composition of the U.S.
-> workforce with that of chief executives in 2025.[^bls]
-> 
-> | Race  | Workforce | Chief Executives | Representation Ratio |
-> |:------|----------:|-----------------:|---------------------:|
-> | White |     75.7% |            85.3% |                 1.13 |
-> | Asian |      7.5% |             7.0% |                 0.93 |
-> | Black |     12.7% |             5.6% |                 0.44 |
-> 
-> - White workers are <span style="color: green;">overrepresented</span> by approximately 13%.
-> - Asian workers are <span style="color: red;">underrepresented</span> by approximately 7%.
-> - Black workers are <span style="color: red;">underrepresented</span> by approximately 56%.
-> 
-> The representation ratio is calculated by dividing each group's
-> percentage of chief executives by its percentage of the workforce.
-> 
-> A representation ratio of 1.00 indicates proportional representation.
+### Racial Representation Relative to Population
+
+The following table shows the representation of each racial
+group in selected occupations relative to its proportion
+of the U.S. population.[^representation]
 
 
-## NOT A PROBLEM: Unequal distributions in non-power areas
+- **1.00** means proportionally represented.
+- <span style="color:red">**Above 1.00**</span> means overrepresented.
+- <span style="color:blue">**Below 1.00**</span> means underrepresented.
+
+| Occupation | White | Black | Asian |
+|:-----------|------:|------:|------:|
+| **Proportional representation** | **1.00** | **1.00** | **1.00** |
+| Overall workforce | <span style="color:red">1.05</span> | <span style="color:blue">0.94</span> | <span style="color:red">1.09</span> |
+| Judges and judicial workers | <span style="color:red">1.03</span> | <span style="color:red">1.35</span> | <span style="color:blue">0.70</span> |
+| Chief executives | <span style="color:red">1.18</span> | <span style="color:blue">0.41</span> | <span style="color:red">1.01</span> |
+| Education administrators | <span style="color:red">1.04</span> | <span style="color:red">1.20</span> | <span style="color:blue">0.64</span> |
+| Editors | <span style="color:red">1.18</span> | <span style="color:blue">0.58</span> | <span style="color:blue">0.93</span> |
+| Computer and IT managers | <span style="color:red">1.01</span> | <span style="color:blue">0.33</span> | <span style="color:red">2.90</span> |
+| Financial managers | <span style="color:red">1.08</span> | <span style="color:blue">0.71</span> | <span style="color:red">1.45</span> |
+| Healthcare managers | <span style="color:red">1.02</span> | <span style="color:red">1.22</span> | <span style="color:blue">0.88</span> |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Unequal distributions in non-power areas are okay.
 
@@ -45,7 +66,7 @@ Unequal distributions in non-power areas are okay.
 > 
 > The following table compares the racial composition of the
 > U.S. workforce[^bls] with that of NBA players during the
-> 2022–2023 season.[^nba]
+> 2022â2023 season.[^nba]
 > 
 > | Race  | Workforce | NBA Players | Representation Ratio |
 > |:------|----------:|------------:|---------------------:|
@@ -96,4 +117,16 @@ the percentages are no longer way out-of-whack.
 
 
 
-
+[^representation]: Calculated using occupational employment
+    statistics from the [U.S. Bureau of Labor Statistics,
+    2025, Table 11](https://www.bls.gov/cps/cpsaat11.htm)
+    and population demographics from the
+    [U.S. Census Bureau, QuickFacts](https://www.census.gov/quickfacts/fact/table/US/RHI425224).
+    Representation ratios were calculated by dividing each
+    racial group's percentage of an occupation by its percentage
+    of the total U.S. population (White 72.3%, Black 13.5%,
+    Asian 6.9%). A ratio of 1.00 indicates proportional
+    representation. Hispanic ethnicity is classified separately
+    from race. Figures are rounded to two decimal places.
+    These ratios measure disparities in representation and do
+    not establish their causes.
