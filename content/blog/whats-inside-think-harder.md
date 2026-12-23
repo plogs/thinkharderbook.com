@@ -45,5 +45,6 @@ it anew. It ends with an Afterword, "Why I Think I'm Right."
 
 You can see the full table of contents on the [home page](/#inside), read
 [excerpts](/excerpt.html) here, or get the book in
-[paperback](https://www.amazon.com/dp/B0HTWH3RBX) or for
+[paperback](https://www.amazon.com/dp/B0HTWH3RBX),
+[hardcover](https://www.amazon.com/dp/B0HX7397PQ) or for
 [Kindle](https://www.amazon.com/dp/B0HTX6RKSM).

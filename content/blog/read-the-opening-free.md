@@ -23,5 +23,6 @@ are intelligent, informed, and sincere, and yet we still can't agree. The rest
 of the book is an attempt to figure out why.
 
 If the sample makes you want more, the book is on Amazon in
-[paperback](https://www.amazon.com/dp/B0HTWH3RBX) and as a
+[paperback](https://www.amazon.com/dp/B0HTWH3RBX), in
+[hardcover](https://www.amazon.com/dp/B0HX7397PQ) and as a
 [Kindle ebook](https://www.amazon.com/dp/B0HTX6RKSM).

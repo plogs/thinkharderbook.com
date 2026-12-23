@@ -93,7 +93,7 @@ occupation relative to that group's share of the general population.
 The problem percentages don't have to be exact. We just do this until
 the percentages are no longer way out-of-whack.
 
-
+That's the pro DEI argument in a nutshell.
 
 
 

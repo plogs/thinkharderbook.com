@@ -43,6 +43,7 @@ disableKinds = ["taxonomy", "term"]
   # Amazon product pages. These are written into the homepage, the excerpt
   # page and the search-engine data at build time.
   paperbackUrl = "https://www.amazon.com/dp/B0HTWH3RBX"
+  hardcoverUrl = "https://www.amazon.com/dp/B0HX7397PQ"
   ebookUrl = "https://www.amazon.com/dp/B0HTX6RKSM"
   # Goodreads page, used in the review invitation (layouts/partials/review-invite.html).
   goodreadsUrl = "https://www.goodreads.com/book/show/268320988"
@@ -78,6 +79,15 @@ disableKinds = ["taxonomy", "term"]
       pages = 250
       published = "2026-12-12"
       link = "paperbackUrl"  # which Amazon link above is this edition's
+
+    [[params.book.editions]]
+      id = "hardcover"
+      label = "Hardcover"
+      format = "Hardcover"
+      isbn = "979-8-9829021-5-3"
+      pages = 250
+      published = "2026-12-21"
+      link = "hardcoverUrl"
 
     [[params.book.editions]]
       id = "kindle"

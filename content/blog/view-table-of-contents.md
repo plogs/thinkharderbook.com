@@ -51,5 +51,6 @@ Page numbers are from the paperback.
 {{< /book-contents >}}
 
 You can [read excerpts](/excerpt.html) here on the site, or get the book on
-Amazon in [paperback](https://www.amazon.com/dp/B0HTWH3RBX) or for
+Amazon in [paperback](https://www.amazon.com/dp/B0HTWH3RBX),
+[hardcover](https://www.amazon.com/dp/B0HX7397PQ) or for
 [Kindle](https://www.amazon.com/dp/B0HTX6RKSM).

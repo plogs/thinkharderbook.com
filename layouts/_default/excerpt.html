@@ -3,7 +3,7 @@
        links from hugo.toml, so they are set in one place. */ -}}
 {{ define "title" }}{{ .Title }}{{ end }}
 {{ define "main" }}
-{{- $buy := printf `<p class="reader-buy"><strong>Keep reading:</strong> <a class="text-link" href="%s">Buy the paperback <span aria-hidden="true">↗</span></a> <a class="text-link" href="%s">Kindle ebook <span aria-hidden="true">↗</span></a></p>` site.Params.paperbackUrl site.Params.ebookUrl }}
+{{- $buy := printf `<p class="reader-buy"><strong>Keep reading:</strong> <a class="text-link" href="%s">Buy the paperback <span aria-hidden="true">↗</span></a> <a class="text-link" href="%s">Hardcover <span aria-hidden="true">↗</span></a> <a class="text-link" href="%s">Kindle ebook <span aria-hidden="true">↗</span></a></p>` site.Params.paperbackUrl site.Params.hardcoverUrl site.Params.ebookUrl }}
 <div id="reading" class="wrap">
 {{ replace .Content "<!-- buy-links -->" $buy | safeHTML }}
 </div>
