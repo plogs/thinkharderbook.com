@@ -1,0 +1,36 @@
+.centered-figure {
+    text-align: center;
+    margin: 2em auto;
+}
+
+.centered-figure img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.centered-figure figcaption {
+    text-align: center;
+    font-size: 0.85em;
+    font-style: italic;
+    color: #777;
+    margin-top: 0.5em;
+}
+
+.centered-figure figcaption p {
+    margin: 0;
+}
+
+.centered-figure figcaption a {
+    display: block;
+    font-size: 0.85em;
+    font-style: normal;
+    margin-top: 0.3em;
+    color: #888;
+    text-decoration: none;
+}
+
+.centered-figure figcaption a:hover {
+    text-decoration: underline;
+}
