@@ -2,6 +2,8 @@
 title: "DEI and the Elephant in the Room"
 date: 2026-12-23T13:26:12-08:00
 style: "custom.css"
+# The post's first address; visitors there are sent here.
+aliases: ["/blog/dei-theory-explained/"]
 draft: false
 summary: "If discriminating against people on the basis of their race or sex is the problem, how does discriminating against people on the basis of their race or sex solve it?"
 ---
@@ -63,10 +65,10 @@ It's possible. But most of us would want more information before
 arriving at that conclusion.
 
 For example, how many Asians aspire to play professional basketball?
-How many try out? How many possess the requisite skills?
-And have members of those various racial groups had comparable
+How many try out?
+Have members of those various racial groups had comparable
 opportunities to develop those skills in the first place?
-Is the
+And is the
 racial makeup of the entire U.S. population even the appropriate
 standard against which to measure representation in the NBA?
 
@@ -282,7 +284,7 @@ But that raises an interesting question.
 
 Which problem are we trying to solve?
 
-1. Unfair discrimination?
+1. Unfair discrimination?  or
 
 2. Disproportionate representation?
 
