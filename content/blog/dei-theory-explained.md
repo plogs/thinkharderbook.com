@@ -133,9 +133,10 @@ Well, now we have an elephant in the room.
 
 
 {{< figure
-  src="images/elephant-in-the-room.jpg"
+  src="images/elephant-in-the-room-1200.jpg"
   alt="An elephant attending a tea party"
   width="400"
+  height="298"
   caption="The elephant in the room. Literally."
   attr="Sam Hood, Sydney, Australia, 1939."
   attrlink="https://commons.wikimedia.org/wiki/File:Elephant%27s_tea_party,_Robur_Tea_Room,_Sydney,_24_March_1939_-_Sam_Hood_(3529604677).jpg"
@@ -247,10 +248,6 @@ But here's a thought.
 
 Why don't we stop beating people up?
 
-It's a little like discovering that Peter has been getting beaten up
-every day and deciding, out of the goodness of our hearts, that it's
-Paul's turn. Why Paul's turn? Because he can take a punch.
-
 _Well we have to do something, don't we?_
 
 
@@ -259,8 +256,8 @@ How about evaluating applicants on the basis of their qualifications
 for the job?
 
 And if we're concerned that the process of determining who's
-qualified is itself biased, then let's examine that process and fix
-it.
+qualified is _itself biased_, then let's examine that process and fix
+it first.
 
 But suppose we have two or more equally qualified applicants and
 we're concerned about favoritism creeping into the final decision.
@@ -269,11 +266,6 @@ Why not leave that decision to chance?
 Flip a coin. Draw a name out of a hat.
 
 At least the coin doesn't care what color you are.
-
-
-And if we're concerned that the process of determining who's
-qualified is _itself biased_, then let's examine that process and fix
-it first.
 
 
 
