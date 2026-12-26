@@ -2,6 +2,7 @@
 title: "DEI and the Elephant in the Room"
 date: 2026-12-23T13:26:12-08:00
 style: "custom.css"
+images: ["images/elephant-in-the-room-1200.jpg"]
 # The post's first address; visitors there are sent here.
 aliases: ["/blog/dei-theory-explained/"]
 draft: false
