@@ -15,8 +15,8 @@ summary: "If discriminating against people on the basis of their race or sex is 
 
 Proponents of DEI (Diversity, Equity, and Inclusion) look out at the
 world and see a problem. They see that the racial and sex composition
-of people in positions of power bears little resemblance to
-that of the general population.
+of people in the workplace---most notably in positions of
+power---bears little resemblance to that of the general population.
 
 Why is that a problem?
 
@@ -25,7 +25,7 @@ discrimination_.
 
 
 For example, Black Americans make up 13.6% of the U.S. population but
-hold considerably less than 13.6% of the positions of power in
+hold considerably less than 13.6% of the positions in
 certain professions. Similar disparities exist for other racial and
 ethnic groups, as well as for men and women, depending on the
 profession.
