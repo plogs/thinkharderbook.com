@@ -46,7 +46,7 @@ disableKinds = ["taxonomy", "term"]
   hardcoverUrl = "https://www.amazon.com/dp/B0HX7397PQ"
   ebookUrl = "https://www.amazon.com/dp/B0HTX6RKSM"
   # Goodreads page, used in the review invitation (layouts/partials/review-invite.html).
-  goodreadsUrl = "https://www.goodreads.com/book/show/268320988"
+  goodreadsUrl = "https://www.goodreads.com/book/show/269137827"
   # YouTube video featured on the homepage: the part of its address after "v=".
   # Set it to "" to hide the section (layouts/partials/intro-video.html).
   introVideoId = "_QNtU_CWjtQ"
